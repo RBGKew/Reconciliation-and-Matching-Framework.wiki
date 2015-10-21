@@ -1,4 +1,4 @@
-This page lists presentations about the reconciliation and matching framework. These have mainly been aimed at audiences working in Biodiversity Informatics.
+This page lists presentations about the reconciliation and matching framework. To date, these have mainly been aimed at audiences working in Biodiversity Informatics.
 
 ## 2015
 Two presentations at the **Biodiversity Information Standards (TDWG)** conference, September 2015, Nairobi, Kenya.
