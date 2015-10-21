@@ -3,7 +3,8 @@ This page lists presentations about the reconciliation and matching framework. T
 ## 2015
 Two presentations at the **Biodiversity Information Standards (TDWG)** conference, September 2015, Nairobi, Kenya.
 
-<a href="http://www.slideshare.net/nickyn/tdwg-2015nicolsonkewmobilisation" target="_blank"><img src="https://image.slidesharecdn.com/tdwg-2015-nicolson-kew-mobilisation-151011231332-lva1-app6892/95/tdwg-2015nicolsonkewmobilisation-1-638.jpg?cb=1444846064" 
+<a href="http://www.slideshare.net/nickyn/tdwg-2015nicolsonkewmobilisation" target="_blank">
+<img style="border:5px solid black" src="https://image.slidesharecdn.com/tdwg-2015-nicolson-kew-mobilisation-151011231332-lva1-app6892/95/tdwg-2015nicolsonkewmobilisation-1-638.jpg?cb=1444846064" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 <a href="http://www.slideshare.net/nickyn/829-tdwg2015nicolsonkewstringstothings" target="_blank"><img src="https://image.slidesharecdn.com/829-tdwg-2015-nicolson-kew-strings-to-things-151011231838-lva1-app6892/95/829-tdwg2015nicolsonkewstringstothings-1-638.jpg?cb=1444846094" 
