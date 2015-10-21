@@ -9,7 +9,7 @@ This (work-in-progress) page defines terms used elsewhere in the project documen
 |**Property**|A field in a **datasource**|
 |**Transformer**|A JavaBean which implements the transform() method to read in a string value from a **property** and return a transformed value. Managed in a separate github project: [String-Transformers](https://github.com/RBGKew/String-Transformers). Multiple transformers can be applied to a single *property*.|
 |**Matcher**|A JavaBean which implements the match() method - accepts two (**transform**ed) values and returns a Boolean flag to indicate if they match or not. Only one matcher can be applied to a **property** (but a composite matcher allows the definition of a set of matchers where all or at least one of the component matchers must return a true value for the composite matcher to return true)|
-|**Reporter**| *TBC* |
+|**Reporter**| A reporter writes a text file report containing details of the matches found. |
 
 #Example
 
