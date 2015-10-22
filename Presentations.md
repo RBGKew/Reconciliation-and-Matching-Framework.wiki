@@ -1,4 +1,4 @@
-This page lists presentations about the reconciliation and matching framework. To date, these have mainly been aimed at audiences working in Biodiversity Informatics.
+This page lists presentations about the reconciliation and matching framework. To date, these have mainly been aimed at audiences working in Biodiversity Informatics. Images are links to slidedecks on SlideShare.
 
 ## 2015
 
