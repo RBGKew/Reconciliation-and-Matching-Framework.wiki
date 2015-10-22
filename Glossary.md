@@ -13,6 +13,7 @@ This (work-in-progress) page defines terms used elsewhere in the project documen
 |**Matcher**|A JavaBean which implements the `match()` method - accepts two (**transform**ed) values and returns a Boolean flag to indicate if they match or not. Only one matcher can be applied to a **property** (but a composite matcher allows the definition of a set of matchers where all or at least one of the component matchers must return a true value for the composite matcher to return true)|
 |**Reporter**| A reporter writes a text file report containing details of the matches found. |
 |**Dictionary**| A file listing pairs of terms that are considered equivalents. Some **transformer**s read in a dictionary data file. |
+|**Record linkage**|This is the computer science term for matching data records based on the contents of their constituent fields (due to lack of shared identifiers). |
 
 #Example
 
