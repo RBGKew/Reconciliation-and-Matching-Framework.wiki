@@ -48,3 +48,7 @@ pro-iBiosphere was an EU funded project aimed at defining the open Biodiversity 
 ####Kew at the pro-iBiosphere hackathon (Nicky Nicolson, Matt Blissett)
 <a href="http://www.slideshare.net/nickyn/nn-leidendatahack" target="_blank"><img src="https://image.slidesharecdn.com/nn-leiden-datahack-140319044240-phpapp02/95/kew-at-the-proibiosphere-data-hackathon-1-638.jpg?cb=1395204256" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+
+The participants prepared a publication on the outcomes of the hackathon:
+
+R. Vos, J. Biserkov, B. Balech, N. Beard, M. Blissett, C. Brenninkmeijer, T. van Dooren, D. Eades, G. Gosline, Q. Groom, T. Hamann, H. Hettling, R. Hoehndorf, A. Holleman, P. Hovenkamp, P. Kelbert, D. King, D. Kirkup, Y. Lammers, T. DeMeulemeester, D. Mietchen, J. Miller, R. Mounce, N. Nicolson, R. Page, A. Pawlik, S. Pereira, L. Penev, K. Richards, G. Sautter, D. Shorthouse, M. Tähtinen, C. Weiland, A. Williams, and S. Sierra, “Enriched biodiversity data as a resource and service,” Biodiversity Data Journal, vol. 2, p. e1125, Jun. 2014. **DOI**: [10.3897/BDJ.2.e1125](http://dx.doi.org/10.3897/BDJ.2.e1125) **URL**: http://bdj.pensoft.net/articles.php?id=1125
