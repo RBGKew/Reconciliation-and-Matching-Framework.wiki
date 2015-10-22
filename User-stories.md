@@ -2,4 +2,6 @@ This (work-in-progress) page lists common user stories implemented by the reconc
 
 ###I have a messy dataset and I want to de-duplicate it
 ###I have two datasets that I want to link up
+####I want to run this process as a batch, without user interaction
+####I want to review and check results interactively, in a spreadsheet-like interface
 ###I have a dataset that I want others to be able to link to
